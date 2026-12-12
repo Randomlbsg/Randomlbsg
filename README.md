@@ -1,7 +1,6 @@
 
-<h1 align="center"> U N D E F I N E D </h1>
 <p align="center">
-  EXPLORE / TEST / BUILD
+  <img src="./banner.png" width="100%">
 </p>
 
 ---
