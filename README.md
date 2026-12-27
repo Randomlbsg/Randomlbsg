@@ -10,12 +10,7 @@
 Exploring Web3 ecosystems, testing protocols
 and building experimental on-chain applications.
 
-### Currently exploring
 
-- GIWA
-- LitVM
-- Base
-- Robinhood Chain
 
 ### Toolkit
 
