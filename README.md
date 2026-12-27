@@ -14,8 +14,6 @@ Currently working on QMS Parallax — an independent monitoring and diagnostics 
 
 ### Toolkit
 
-### Toolkit
-
 ![Python](https://img.shields.io/badge/Python-151515?style=for-the-badge&logo=python)
 ![Linux](https://img.shields.io/badge/Linux-151515?style=for-the-badge&logo=linux)
 ![JavaScript](https://img.shields.io/badge/JavaScript-151515?style=for-the-badge&logo=javascript)
