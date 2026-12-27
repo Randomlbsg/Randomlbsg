@@ -6,9 +6,9 @@
 ---
 
 ### About me
+Exploring Web3 infrastructure, running testnet nodes and building tools for node operators.
 
-Exploring Web3 ecosystems, testing protocols
-and building experimental on-chain applications.
+Currently working on QMS Parallax — an independent monitoring and diagnostics platform for QMS nodes.
 
 
 
