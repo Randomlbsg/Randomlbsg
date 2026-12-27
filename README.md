@@ -14,8 +14,12 @@ Currently working on QMS Parallax — an independent monitoring and diagnostics 
 
 ### Toolkit
 
-![Solidity](https://img.shields.io/badge/Solidity-151515?style=for-the-badge&logo=solidity)
+### Toolkit
+
+![Python](https://img.shields.io/badge/Python-151515?style=for-the-badge&logo=python)
+![Linux](https://img.shields.io/badge/Linux-151515?style=for-the-badge&logo=linux)
 ![JavaScript](https://img.shields.io/badge/JavaScript-151515?style=for-the-badge&logo=javascript)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-151515?style=for-the-badge&logo=cloudflare)
 ![GitHub](https://img.shields.io/badge/GitHub-151515?style=for-the-badge&logo=github)
 ![HTML5](https://img.shields.io/badge/HTML5-151515?style=for-the-badge&logo=html5)
 
